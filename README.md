@@ -1,6 +1,6 @@
 # BiliSponsorBlock-ios
 
-##目前上游删库，导致服务端无法获取可跳过片段，等待以后有新的方案了再更新吧！暂时不可用
+## 目前上游删库，导致服务端无法获取可跳过片段，等待以后有新的方案了再更新吧！暂时不可用
 
 适用于官方哔哩哔哩 iOS App 的空降助手插件，通过注入 dylib 的方式提供 SponsorBlock 片段识别、提示和自动跳过功能。
 本插件借助 [BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) 项目的支持，实现空降片段数据获取与相关功能。
